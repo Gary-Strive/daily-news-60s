@@ -25,7 +25,7 @@ const MULTI_NOTIFY = false;
 const CHUNK_SIZE = 5;
 
 // 点击通知打开的 HTML 新闻海报
-const HTML_URL = "https://gary-strive.github.io/daily-news-60s/";
+const HTML_URL = "https://news.cragrow.com/";
 
 // 允许同一天重复通知
 const ALLOW_REPEAT = true;
