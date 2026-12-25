@@ -11,9 +11,9 @@
  * cron "0 0 8 * * *" script-path=60s.js, tag=每日60秒新闻
  */
 
-const API_URL = "https://60s-api.viki.moe/v2/60s";
+const API_URL = "https://60s.viki.moe/v3/60s";
 const FALLBACK_APIS = [
-  "https://60s.viki.moe/v2/60s"
+  "https://60s.zellon.top/v3/60s"
 ];
 
 // 新闻最多显示条数；0 表示不限制
@@ -114,10 +114,10 @@ function buildSubtitle(data) {
 
   const date = cleanText(data.date) || getToday();
   const weekday = cleanText(
-    data.day_of_week || data.weekday || data.week
+    data.dayOfWeek || data.day_of_week || data.weekday || data.week
   );
   const lunar = cleanText(
-    data.lunar_date || data.lunar || data.chinese_calendar
+    data.lunarDate || data.lunar_date || data.lunar || data.chinese_calendar
   );
 
   parts.push(date);
